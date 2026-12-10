@@ -8,6 +8,6 @@ Entry for **Donut Duel: Recipes Go Head to Head** — a donut recipe you would b
 
 ## The recipe
 
-**Brown-Butter Miso Caramel Donuts (makes 8)** — a yeasted ring donut enriched with nutty brown butter, finished with a salty-sweet white miso caramel glaze and toasted sesame seeds. Exact amounts, times and temperatures throughout, written so a beginner can cook from it tonight.
+**Brown-Butter Miso Caramel Donuts (makes 8)** — a yeasted ring donut enriched with nutty brown butter, finished with a salty-sweet white miso caramel glaze and toasted sesame seeds. Exact amounts, times and temperatures throughout, written so a beginner can cook from it tonight — and so a judge can taste why it wins.
 
 Run `node main.ts` and it writes the recipe to `/output/entry.txt`.

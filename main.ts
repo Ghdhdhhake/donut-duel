@@ -1,5 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// The judged entry: a donut recipe built to win a head-to-head duel.
+// Brown butter in the dough, white miso in the glaze — salty, sweet, nutty.
+// The glaze goes on while the donuts are still warm so it sets glossy.
 const entry = `Brown-Butter Miso Caramel Donuts (makes 8)
 
 Dough: 320g bread flour, 7g instant yeast, 50g sugar, 6g salt, 180ml warm milk (40C), 1 egg, 40g brown butter, cooled.
